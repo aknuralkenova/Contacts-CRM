@@ -1,0 +1,24 @@
+{
+  "contacts": [
+    {
+      "id": "c_1",
+      "name": "Aknur Alkenova",
+      "email": "aknurr@example.com",
+      "phone": "+77001234567",
+      "company": "IAC Water Resources",
+      "status": "active",
+      "notes": "Leading/System Analyst",
+      "createdAt": "2026-02-23T10:00:00.000Z",
+      "updatedAt": "2026-02-23T10:00:00.000Z"
+    },
+    {
+      "id": "77ea75ae-3904-4194-9b9e-e739de13ebe9",
+      "name": "УФФФФФФ",
+      "email": "aknur.alkenova04@gmail.com",
+      "phone": "+77751232323",
+      "status": "active",
+      "notes": "ккккк",
+      "updatedAt": "2026-02-23T18:55:34.611Z"
+    }
+  ]
+}
