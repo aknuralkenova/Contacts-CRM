@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0b0b67fa-0926-40b7-a3e4-46bb53f46431" name="Changes" comment="" />
+    <list default="true" id="0b0b67fa-0926-40b7-a3e4-46bb53f46431" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -29,6 +32,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "Merging main",
     "javascript.preferred.runtime.type.id": "node",
     "last_opened_file_path": "C:/Users/Акнур/OneDrive/Рабочий стол/contacts-crm",
     "node.js.detected.package.eslint": "true",
@@ -54,7 +58,7 @@
       <option name="presentableId" value="Default" />
       <updated>1771871858490</updated>
       <workItem from="1771871860452" duration="75000" />
-      <workItem from="1771872821764" duration="1775000" />
+      <workItem from="1771872821764" duration="3278000" />
     </task>
     <servers />
   </component>
